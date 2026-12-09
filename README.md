@@ -1,10 +1,6 @@
 
 <div align="center">
-  <img
-    src="./Jean%20d%27Amour%20Banner.png"
-    width="100%"
-    alt="Jean d'Amour GitHub Banner"
-  />
+ 
 
   <br />
 
