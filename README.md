@@ -1,6 +1,19 @@
 
-<div align="center">
- 
+&#x20;\<div align="center">   \<img     src="./jdi-github-banner.png"     width="100%"     alt="J.D.I Frontend Developer Banner"   />
+
+&#x20; \<br />
+
+# 👋 Hello, I'm Jean d'Amour
+
+### Frontend Developer | Learning JavaScript & React
+
+**Turning curiosity into code, and ideas into websites.**
+
+&#x20; \<img src="[https://img.shields.io/badge/LEARN-0A192F?style=for-the-badge](https://img.shields.io/badge/LEARN-0A192F?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/BUILD-F75702?style=for-the-badge](https://img.shields.io/badge/BUILD-F75702?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/GROW-0EB4F7?style=for-the-badge](https://img.shields.io/badge/GROW-0EB4F7?style=for-the-badge)" />
+\</div>
+
 
   <br />
 
