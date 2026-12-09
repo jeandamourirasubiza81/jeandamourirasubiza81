@@ -76,19 +76,26 @@ A live TV show catalog application built with React. It allows users to explore 
 
 <div align="center">
 
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=jeandamourirasubiza81&show_icons=true&theme=tokyonight"
-    height="180"
-    alt="Jean d'Amour GitHub Statistics"
-  />
+  <a href="https://github.com/jeandamourirasubiza81">
+    <img
+      src="https://img.shields.io/badge/GitHub-View_My_Profile-181717?style=for-the-badge&logo=github"
+      alt="View My GitHub Profile"
+    />
+  </a>
 
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeandamourirasubiza81&layout=compact&theme=tokyonight"
-    height="180"
-    alt="Jean d'Amour Top Languages"
-  />
+  <a href="https://github.com/jeandamourirasubiza81?tab=repositories">
+    <img
+      src="https://img.shields.io/badge/Repositories-Explore_My_Projects-F75702?style=for-the-badge"
+      alt="Explore My Repositories"
+    />
+  </a>
 
 </div>
+
+- 👨‍💻 **GitHub:** [Jean d'Amour](https://github.com/jeandamourirasubiza81)
+- 📁 **Repositories:** [View My Projects](https://github.com/jeandamourirasubiza81?tab=repositories)
+- 📈 **Contributions:** View my contribution graph on my GitHub profile.
+
 
 ## 🎯 My Vision
 
