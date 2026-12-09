@@ -1,69 +1,77 @@
-
-<div align="center">
+&#x20;\<div align="center">
 
 # 👋 Hello, I'm Jean d'Amour
 
-### Frontend Developer | Building My Digital Future
+### Frontend Developer | Learning JavaScript & React
 
 **Turning curiosity into code, and ideas into websites.**
 
-<img src="https://img.shields.io/badge/LEARN-0A192F?style=for-the-badge" />
-<img src="https://img.shields.io/badge/BUILD-F75702?style=for-the-badge" />
-<img src="https://img.shields.io/badge/GROW-0EB4F7?style=for-the-badge" />
+\<img src="[https://img.shields.io/badge/LEARN-0A192F?style=for-the-badge](https://img.shields.io/badge/LEARN-0A192F?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/BUILD-F75702?style=for-the-badge](https://img.shields.io/badge/BUILD-F75702?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/GROW-0EB4F7?style=for-the-badge](https://img.shields.io/badge/GROW-0EB4F7?style=for-the-badge)" />
 
-</div>
+\</div>
 
 ---
 
 ## 📖 My Developer Story
 
-Every developer starts somewhere. My journey started with curiosity about how websites are created.
+My journey into web development started with curiosity. I wanted to understand how websites are designed, built, and made interactive.
 
-I began exploring **HTML and CSS**, learning how to structure and style web pages. Then I started learning **JavaScript**, discovering how to make websites interactive.
+I started learning **HTML and CSS**, where I discovered how to structure and style web pages. Then I moved on to **JavaScript**, which introduced me to programming logic and interactive websites.
 
-Today, I am continuing my journey with **React**, building projects and improving my problem-solving skills one step at a time.
+Today, I am learning **React** and building practical projects to turn my knowledge into real-world experience.
 
-I believe that every line of code is an opportunity to learn something new.
+I believe becoming a good developer is a journey of continuous learning, creativity, and problem-solving.
 
-## 🚀 My Journey So Far
+## 🚀 My Learning Journey
 
-- 🌐 Started with HTML and CSS.
-- ⚡ Started learning JavaScript.
-- ⚛️ Exploring React and reusable components.
-- 🛠️ Building practical projects.
+- 🌐 Learning HTML and CSS.
+- ⚡ Improving my JavaScript skills.
+- ⚛️ Learning React and reusable components.
+- 🛠️ Building practical web development projects.
 - 🎯 Working toward becoming a professional Frontend Developer.
 
-## 🛠️ My Tech Stack
+## 🛠️ Technologies & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode" />
-</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode)" /> \</p>
 
-## 💻 Projects I'm Building
+## 💻 My Projects
 
-**📚 BookHub**  
+### 📋 Desklist
+
+A task management application.
+
+🔗 [Live Demo](https://desklist.netlify.app/)
+
+### 📚 BookHub
+
 A book website built with React.
 
-**🌐 Personal Portfolio**  
-My personal website showcasing my learning journey and projects.
+🔗 [Live Demo](https://react-first-project-ny4pmubb4-jeandamourirasubiza81.vercel.app/)
 
-**🎬 Marquee Live Catalog**  
+### 🌐 Personal Portfolio
+
+My personal website showcasing my skills, projects, and learning journey.
+
+🔗 [Visit My Portfolio](https://damourport.netlify.app/)
+
+### 🎬 Marquee Live Catalog
+
 A catalog application that I am learning to improve with React and AI integration.
 
 ## 🎯 My Vision
 
-My goal is to become a skilled Web Developer who builds useful, accessible, and modern digital experiences.
+My goal is to become a skilled Web Developer who creates useful, accessible, and modern digital experiences.
 
-I am committed to learning, practicing, making mistakes, and improving every day.
+I am committed to learning new technologies, building projects, solving problems, and improving every day.
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### 🔵 KEEP LEARNING. 🟠 KEEP BUILDING.
 
-*The journey is still going. This is only the beginning.*
+*Every expert was once a beginner. My journey continues.*
 
-**Thanks for visiting my profile! 👋**
+**Thanks for visiting my GitHub profile! 👋**
 
-</div>
+\</div>
