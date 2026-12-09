@@ -1,4 +1,6 @@
-&#x20;\<div align="center">
+
+
+\<div align="center">
 
 # 👋 Hello, I'm Jean d'Amour
 
