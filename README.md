@@ -71,20 +71,23 @@ A live TV show catalog application built with React. It allows users to explore 
 
 🔗 **[GitHub Repository](https://github.com/jeandamourirasubiza81/Marquee-the-live-catalog-lab)**
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
+
   <img
-    src="https://github-readme-stats.vercel.app/api?username=jeandamourirasubiza81&show_icons=true&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="GitHub Stats"
+    src="https://github-readme-stats.vercel.app/api?username=jeandamourirasubiza81&show_icons=true&theme=tokyonight"
+    height="180"
+    alt="Jean d'Amour GitHub Statistics"
   />
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeandamourirasubiza81&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="Top Languages"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeandamourirasubiza81&layout=compact&theme=tokyonight"
+    height="180"
+    alt="Jean d'Amour Top Languages"
   />
+
 </div>
 
 ## 🎯 My Vision
