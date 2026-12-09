@@ -1,19 +1,10 @@
 
-&#x20;\<div align="center">   \<img     src="./jdi-github-banner.png"     width="100%"     alt="J.D.I Frontend Developer Banner"   />
-
-&#x20; \<br />
-
-# 👋 Hello, I'm Jean d'Amour
-
-### Frontend Developer | Learning JavaScript & React
-
-**Turning curiosity into code, and ideas into websites.**
-
-&#x20; \<img src="[https://img.shields.io/badge/LEARN-0A192F?style=for-the-badge](https://img.shields.io/badge/LEARN-0A192F?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/BUILD-F75702?style=for-the-badge](https://img.shields.io/badge/BUILD-F75702?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/GROW-0EB4F7?style=for-the-badge](https://img.shields.io/badge/GROW-0EB4F7?style=for-the-badge)" />
-\</div>
-
+<div align="center">
+  <img
+    src="./jdi-github-banner.png"
+    width="100%"
+    alt="J.D.I Frontend Developer Banner"
+  />
 
   <br />
 
@@ -26,7 +17,6 @@
   <img src="https://img.shields.io/badge/LEARN-0A192F?style=for-the-badge" />
   <img src="https://img.shields.io/badge/BUILD-F75702?style=for-the-badge" />
   <img src="https://img.shields.io/badge/GROW-0EB4F7?style=for-the-badge" />
-
 </div>
 
 ---
@@ -52,9 +42,7 @@ I believe becoming a good developer is a journey of continuous learning, creativ
 ## 🛠️ Technologies & Tools
 
 <div align="center">
-
   <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode" alt="My Skills" />
-
 </div>
 
 ## 💻 My Projects
@@ -86,7 +74,6 @@ A live TV show catalog application built with React. It allows users to explore 
 ## 📊 GitHub Statistics
 
 <div align="center">
-
   <img
     src="https://github-readme-stats.vercel.app/api?username=jeandamourirasubiza81&show_icons=true&theme=tokyonight&hide_border=true"
     height="165"
@@ -98,7 +85,6 @@ A live TV show catalog application built with React. It allows users to explore 
     height="165"
     alt="Top Languages"
   />
-
 </div>
 
 ## 🎯 My Vision
