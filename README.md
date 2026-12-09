@@ -32,7 +32,9 @@ I believe becoming a good developer is a journey of continuous learning, creativ
 
 ## 🛠️ Technologies & Tools
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode)" />
+\</p>
 
 ## 💻 My Projects
 
