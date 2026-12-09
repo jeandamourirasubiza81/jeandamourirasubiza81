@@ -28,7 +28,7 @@
 My journey into web development started with curiosity. I wanted to understand how websites are designed, built, and made interactive.
 
 I started by learning **HTML and CSS**, where I discovered how to structure and style web pages. Then I moved on to **JavaScript**, which introduced me to programming logic and interactive websites.
-
+sudo suspend web service marquee-ai-backend 
 Today, I am learning **React** and building practical projects to turn my knowledge into real-world experience.
 
 I believe becoming a good developer is a journey of continuous learning, creativity, and problem-solving.
@@ -58,7 +58,7 @@ I believe becoming a good developer is a journey of continuous learning, creativ
   <br/><br/>
 
   <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode" alt="My Skills" />
-
+sudo suspend web service marquee-ai-backend 
 </div>
 
 ---
