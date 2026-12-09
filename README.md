@@ -1,9 +1,10 @@
 
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/jeandamourirasubiza81/jeandamourirasubiza81/main/profile-banner.webp" width="100%" alt="Jean d'Amour - Frontend Developer" />
+  <img src="https://raw.githubusercontent.com/jeandamourirasubiza81/jeandamourirasubiza81/main/Jean%20d%27Amour%20Banner.webp" width="100%" alt="Jean d'Amour Banner" />
 </div>
 
+---
 ---
 
 # 👋 Hello, I'm Jean d'Amour
